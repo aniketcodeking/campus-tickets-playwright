@@ -1,0 +1,12 @@
+{
+  "name": "campus-tickets-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "playwright test",
+    "ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": { "@playwright/test": "1.66.1" }
+}
